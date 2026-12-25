@@ -1,5 +1,7 @@
-.venv/
-venv/
-.env
-__pycache__/
+*.venv/
+*venv/
+*.env
+*__pycache__/
 Lectures/
+*.log
+*.ruff_cache
