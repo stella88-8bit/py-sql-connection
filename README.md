@@ -1,1 +1,1 @@
-# python-sql-connection-first
+# python-sql-aiogram
